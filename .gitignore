@@ -224,3 +224,7 @@ __marimo__/
 
 # Gráficos
 /graficos
+
+# dados reais (muito grandes)
+/data/microdados_enem_2025
+/data/RESULTADOS_2025.csv
